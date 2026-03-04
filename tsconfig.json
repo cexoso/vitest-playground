@@ -1,20 +1,5 @@
 {
   "compilerOptions": {
-    "target": "es6",
-    "module": "CommonJS",
-    "declaration": true,
-    "moduleResolution": "node",
-    "strict": true,
-    "sourceMap": true,
-    "isolatedModules": false,
-    "esModuleInterop": true,
-    "skipLibCheck": true
-  },
-  "include": ["src", "index.ts"],
-  "ts-node": {
-    "transpileOnly": true,
-    "compilerOptions": {
-      "module": "CommonJS"
-    }
+    "baseUrl": "." // 这个配置只是让 IDE 不报错，实际上 vitest 的编译与这个配置没有关系，即使删掉这个配置，vitest 一样能跑，并且结果没有变化
   }
 }
